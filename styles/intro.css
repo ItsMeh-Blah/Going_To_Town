@@ -23,11 +23,22 @@ body {
 form {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 15px 10px;
 }
 
 label {
     text-align: left;
+}
+
+label.error{
+    color: red;
+    font-size: 0.9rem;
+    margin-top: -5px;
+    text-align: left;
+}
+
+input{
+    margin-bottom: 5px;
 }
 
 input,
@@ -38,7 +49,7 @@ button {
     padding: 8px;
 }
 
-button {
+input[type="submit"] {
     font-size: 1em;
     padding: 10px 15px;
     border-color: var(--darkGreen);
@@ -47,14 +58,34 @@ button {
     border-radius: 5%;
 }
 
-button:hover {
+input[type="submit"]:hover {
     background-color: var(--mediumLightGreen);
 }
 
-button:active {
+input[type="submit"]:active {
     background-color: var(--mediumDarkGreen);
 }
 
+#pageFooter {
+    width: 100%;
+    position: static;
+    bottom: 0;
+    left: 0;
+    background-color: var(--darkGreen);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 10px;
+}
+
+#pageFooter a:link{
+    color: var(--background);
+}
+
+#pageFooter a:visited{
+    color:white;
+}
 
 @media (min-width: 768px) {
     #container {
@@ -79,6 +110,10 @@ button:active {
     button {
         width: auto;
         padding: 10px 20px;
+    }
+
+    label.error{
+        grid-column: 2 / 3;
     }
 }
 
