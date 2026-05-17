@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Going to Town</title>
+    <link href="./styles/intro.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="container">
+        <h2>Welcome to Going to Town!</h2>
+        <p>Before you start please fill out the form below.</p>
+        <div>
+            <form action="game.html" id="myForm" method="get" name="reForm">
+                <label for="firstName">First Name: </label>
+                <input id="firstName" name="firstName" placeholder="First Name" type="text" />
+                <label for="lastName">Last Name: </label>
+                <input id="lastName" name="lastName" placeholder="Last Name" type="text" />
+                <label for="username">Username: </label>
+                <input id="username" name="theUsername" placeholder="Username" type="text" />
+                <label for="phone">Phone number: </label>
+                <input id="phone" name="thePhone" placeholder="#-###-###-####" type="tel" />
+                <label for="city">City: </label>
+                <input id="city" name="city" placeholder="City" type="text" />
+                <label for="emailAddr">Email: </label>
+                <input id="emailAddr" name="theEmailAddr" placeholder="Email" size="35" type="email" />
+                <input id="btnSub" type="submit" value="Submit" />
+            </form>
+        </div>
+        <div id="msgDiv">
+            <span id="firstMsg"></span><br />
+            <span id="lastMsg"></span><br />
+            <span id="userMsg"></span><br />
+            <span id="phoneNumMsg"></span><br />
+            <span id="cityMsg"></span><br />
+            <span id="emailMsg"></span><br />
+
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/additional-methods.min.js"></script>
+    <script src="./js/intro.js"></script>
+</body>
+
+</html>

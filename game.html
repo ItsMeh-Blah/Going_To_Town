@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Going To Town</title>
+    <link href="./styles/game.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="container">
+        <h2>Welcome To Going To Town</h2>
+
+        <section id="playerInfo">
+            <h3>Player Information</h3>
+            <p id="pName"></p>
+            <p id="pUsername"></p>
+            <p id="pPhone"></p>
+            <p id="pCity"></p>
+            <p id="pEmail"></p>
+            <p id="pLastVisit"></p>
+            <p id="pPreviousScore"></p>
+
+            <p>
+                <a href="#" id="changeCredentials"></a>
+            </p>
+            <div id="weatherAnimation">
+                <img id="animationFrame" src="" alt="Game Animation">
+            </div>
+        </section>
+
+        <section id="roundsContainer">
+            <label for="rounds">Number of Rounds (1-11):</label>
+            <input id="rounds" type="text">
+            <div id="roundsMsg"></div>
+            <button id="startBtn">Start Game</button>
+        </section>
+
+        <section id="gameOutputArea">
+            <h3>Round Results!</h3>
+            <div id="diceImages"></div>
+
+            <div id="gameOutput">Press "Roll Dice" to begin the game.</div>
+        </section>
+
+        <section id="gameControls">
+            <button id="rollBtn">Roll Dice</button>
+            <button id="leaveBtn">Leave Game</button>
+            <button id="playAgainBtn">Play Again</button>
+        </section>
+    </div>
+
+    <script src="./js/game.js"></script>
+    <script src="./js/gameTest.js"></script>
+
+    <footer id="pageFooter">
+        <p>Licensed images:</p>
+        <a href="https://pngtree.com/freepng/cartoon-cute-cute-little-sun_4628469.html?sol=downref&id=bef" target="_blank" rel="noopener noreferrer">Sun PNG
+            Designed By 588ku</a> <br>
+        <a href="https://www.magnific.com/free-vector/cloudy-weather-with-rain-illustration_415978634.htm" target="_blank" rel="noopener noreferrer">Rain cloud
+            PNG Designed by brgfx</a><br>
+        <a href="https://www.magnific.com/free-vector/rainbow-flat-colour_168221793.htm" target="_blank" rel="noopener noreferrer">Rainbow PNG Designed by
+            juicy_fish</a>
+    </footer>
+</body>
+
+</html>

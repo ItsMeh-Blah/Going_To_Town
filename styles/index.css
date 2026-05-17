@@ -1,0 +1,119 @@
+:root {
+    --background: hsl(35, 38%, 75%);
+    --darkGreen: hsl(120, 75%, 14%);
+    --mediumGreen: hsl(120, 46%, 58%);
+    --mediumLightGreen: hsl(120, 46%, 68%);
+    --mediumDarkGreen: hsl(120, 46%, 48%);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: var(--background);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+#myHeader {
+    color: var(--darkGreen);
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+    text-shadow: none2px 2px 4px black;
+    animation:
+        popIn 1s ease-out,
+        pulse 3s ease-in-out infinite;
+}
+
+#skip {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 240px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: var(--darkGreen);
+    color: white;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#skip:hover {
+    background-color: var(--darkGreen);
+    transform: translateX(-50%) scale(1.05);
+}
+
+#myCanvas{
+    width: 400px;
+    height: 320px;
+}
+
+#butterfly1 {
+    position: absolute;
+    z-index: 1000;
+}
+
+#butterfly2{
+    position: absolute;
+    z-index: 1000;
+    transform: rotate(35deg);
+}
+
+#pageFooter {
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  background-color: var(--darkGreen);
+  color: white;
+  text-align: center;
+  font-size: 0.8rem;
+  padding: 10px;
+}
+
+#pageFooter a:link{
+    color: var(--background);
+}
+
+#pageFooter a:visited{
+    color:white;
+}
